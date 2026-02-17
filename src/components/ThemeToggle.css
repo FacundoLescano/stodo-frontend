@@ -1,0 +1,23 @@
+.theme-toggle {
+  width: 100%;
+}
+
+.theme-toggle-compact {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: var(--radius-sm);
+  color: var(--text-secondary);
+  transition: all var(--transition);
+  border: 1px solid var(--border);
+  background: transparent;
+  cursor: pointer;
+}
+
+.theme-toggle-compact:hover {
+  color: var(--accent-light);
+  border-color: var(--accent);
+  background: var(--accent-bg);
+}

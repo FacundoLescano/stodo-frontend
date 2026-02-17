@@ -1,0 +1,32 @@
+.topic-list {
+  margin-top: 32px;
+}
+
+.topic-list-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: var(--text-primary);
+}
+
+.topic-list-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 640px) {
+  .topic-list {
+    margin-top: 24px;
+  }
+
+  .topic-list-title {
+    font-size: 1.15rem;
+    margin-bottom: 16px;
+  }
+
+  .topic-list-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}

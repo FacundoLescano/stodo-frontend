@@ -1,0 +1,59 @@
+.topic-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.topic-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.topic-card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--accent-light);
+  margin-bottom: 8px;
+}
+
+.topic-card-content {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  white-space: pre-wrap;
+}
+
+.topic-card-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 500;
+  transition: color var(--transition);
+}
+
+.topic-card-toggle:hover {
+  color: var(--accent-light);
+}
+
+@media (max-width: 640px) {
+  .topic-card {
+    padding: 16px;
+  }
+
+  .topic-card:hover {
+    transform: none;
+  }
+
+  .topic-card-title {
+    font-size: 0.95rem;
+  }
+
+  .topic-card-content {
+    font-size: 0.85rem;
+  }
+}
